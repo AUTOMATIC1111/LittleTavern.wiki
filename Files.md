@@ -5,3 +5,5 @@
 [tarot.zip](https://github.com/user-attachments/files/36526842/tarot.zip)
 
 [Seraphina.zip](https://github.com/user-attachments/files/36544948/Seraphina.zip)
+
+[artifacts.zip](https://github.com/user-attachments/files/36594715/artifacts.zip)
