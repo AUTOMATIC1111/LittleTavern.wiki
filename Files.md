@@ -7,3 +7,5 @@
 [Seraphina.zip](https://github.com/user-attachments/files/36544948/Seraphina.zip)
 
 [artifacts.zip](https://github.com/user-attachments/files/36594715/artifacts.zip)
+
+[books.zip](https://github.com/user-attachments/files/36595368/books.zip)
